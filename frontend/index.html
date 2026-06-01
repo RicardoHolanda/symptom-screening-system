@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Triagem Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="disclaimer-modal" class="modal">
+        <div class="modal-content">
+            <h2>⚠️ AVISO IMPORTANTE</h2>
+            <p>Este sistema é uma ferramenta automatizada de <strong>triagem preliminar</strong> baseada em Inteligência Artificial.</p>
+            <p class="alert-text">Ele NÃO substitui uma consulta médica, diagnóstico profissional ou exames clínicos.</p>
+            <p>A responsabilidade pelas decisões de saúde é compartilhada. Ao continuar, você compreende que o sistema serve apenas como um guia de orientação e apoio informacional.</p>
+            <button id="btn-aceitar" class="btn-primary">Compreendo e Desejo Continuar</button>
+        </div>
+    </div>
+
+    <div id="main-content" class="container blurred">
+        <header>
+            <h1>Triagem de Sintomas Web</h1>
+            <p>Selecione os sintomas abaixo para obter uma recomendação preliminar de urgência.</p>
+        </header>
+
+        <main>
+            <form id="symptom-form">
+                <div class="checkbox-group">
+                    <label class="checkbox-card">
+                        <input type="checkbox" name="febre" value="1">
+                        <span class="custom-checkbox"></span>
+                        Febre Alta
+                    </label>
+
+                    <label class="checkbox-card">
+                        <input type="checkbox" name="tosse" value="1">
+                        <span class="custom-checkbox"></span>
+                        Tosse Persistente
+                    </label>
+
+                    <label class="checkbox-card">
+                        <input type="checkbox" name="dor_cabeca" value="1">
+                        <span class="custom-checkbox"></span>
+                        Dor de Cabeça
+                    </label>
+
+                    <label class="checkbox-card">
+                        <input type="checkbox" name="falta_ar" value="1">
+                        <span class="custom-checkbox"></span>
+                        Falta de Ar / Dificuldade para respirar
+                    </label>
+
+                    <label class="checkbox-card">
+                        <input type="checkbox" name="dor_garganta" value="1">
+                        <span class="custom-checkbox"></span>
+                        Dor de Garganta
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Avaliar Sintomas</button>
+            </form>
+
+            <div id="result-container" class="result-box hidden">
+                <h2 id="result-status">Urgência</h2>
+                <p id="result-text"></p>
+                <small class="footer-notice">Lembrete: Em caso de dúvida ou agravamento, procure sempre o SUS ou o serviço de saúde mais próximo.</small>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
